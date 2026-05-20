@@ -1,0 +1,205 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Navigation BAR*/
+
+nav {
+    background-color: darkgreen;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 18px;
+}
+
+/* Header */
+
+header {
+    background-color: lightgreen;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: darkgreen;
+    font-size: 40px;
+}
+
+/* Sections */
+
+section {
+    background-color: rgba(197, 238, 197, 0.5);
+    margin: 20px;
+    padding: 20px;
+}
+
+/* Headings */
+
+h2 {
+    color: black;
+    text-align: center;
+}
+
+/* Images */
+
+img {
+    width: 300px;
+    height: auto;
+    margin-top: 15px;
+}
+
+/* Products */
+
+.product {
+    margin-bottom: 30px;
+}
+
+/* Form */
+
+input,
+textarea {
+    width: 250px;
+    padding: 10px;
+}
+
+/* Button */
+
+button {
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    img {
+        width: 100%;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+    }
+
+}
+h2 {
+    color: darkgreen;
+    text-align: center;
+}
+.about-text {
+    text-align: center;
+}
+.about-text {
+    text-align: center;}
+    
+.center-image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 250px;
+    height: auto;
+    max-height: 400px;
+}
+header img {
+    width: 100%;
+    height: auto;
+}
+BODY {
+    font-family: Arial;
+    background-color: darkgreen;
+    margin: 0;
+}
+.product img,
+.product span {
+    vertical-align: middle;
+}
+.product span {
+    color: maroon;  
+    font-weight: bold;
+}
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.contact-info {
+    text-align: right;
+}
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .product {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .product span {
+        display: block;
+        margin-top: 10px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .center-image {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
