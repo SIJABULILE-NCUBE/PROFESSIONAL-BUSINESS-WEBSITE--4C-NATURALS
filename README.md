@@ -46,19 +46,7 @@ The website shows four handmade products:
 
 ## Version 2: What I Fixed From My Review
 
-I first submitted this project on **20 May 2026** and got a project review from Melsoft Academy. **I fixed the website according to that report.** This section shows my scores and what I did about each point.
-
-### My review scores
-
-| Category | Score | Out of |
-|---|---|---|
-| Code Quality | 16 | 20 |
-| Adherence to Best Practices | 11 | 20 |
-| Readability and Documentation | 18 | 20 |
-| User Interface | 11 | 20 |
-| Functionality | 13 | 20 |
-| Presentation | 14 | 20 |
-| **Total** | **83** | **120 (69%)** |
+I first submitted this project on **20 May 2026** and got a project review from Melsoft Academy. **I fixed the website according to that report.** This section shows the feedback I got and what I did about each point.
 
 **My instructor's comment:**
 > "Well done, ensure that you work on improving your UI as well as linking your external html pages correctly."
@@ -68,11 +56,11 @@ I first submitted this project on **20 May 2026** and got a project review from 
 | Feedback | What I fixed |
 |---|---|
 | **Link the external HTML pages correctly** | My Home page menu used `#about`, `#products` and `#contact`. These only jumped down the same page, so you could never get to my other pages. Now the menu on every page opens `index.html`, `about.html`, `products.html` and `contact.html`. The page you are on is highlighted. |
-| **Improve the UI** (11/20) | I redesigned the whole website. It now has a big banner on the Home page, a menu that stays at the top, product cards, "why choose us" boxes, purple sections with buttons and a proper footer. I used the same colours, fonts and spacing on every page. |
-| **Functionality** (13/20) | My images were not showing on the live site. My folder was called `IMAGES` but my code said `images/`. Netlify sees capital and small letters as different, so it could not find my photos. I renamed the folder and all my photos to small letters with no spaces, and made the photos smaller so the pages load faster. I also fixed the contact form and made the phone number and email clickable. |
-| **Best Practices** (11/20): linting, error handling and file organisation | **Linting:** I checked every page with the W3C validator and my CSS with Stylelint, and fixed everything they found. All files now pass with 0 errors. **Error handling:** my form now has labels and `required` boxes, so it shows a message if you leave a box empty or type a wrong email. **File organisation:** my photos now have clear names like `hair-growth-oil.jpg`. I also cleaned up my CSS. Some rules were written twice and were fighting each other. My second `BODY` rule was even turning the whole page dark green. Now each rule is written once. I also added `lang` and `charset`, added labels to my form, fixed HTML attributes that had no space between them and used proper tags like `<header>`, `<main>` and `<footer>`. |
-| **Presentation** (14/20) | All four pages now have the same menu, footer and style, so it looks like one real business. I stopped making every paragraph bold so the text is easier to read. |
-| **Readability and Documentation** (18/20) | I added simple comments to my CSS and HTML and rewrote this README to explain all my changes. |
+| **Improve the UI** | I redesigned the whole website. It now has a big banner on the Home page, a menu that stays at the top, product cards, "why choose us" boxes, purple sections with buttons and a proper footer. I used the same colours, fonts and spacing on every page. |
+| **Functionality** | My images were not showing on the live site. My folder was called `IMAGES` but my code said `images/`. Netlify sees capital and small letters as different, so it could not find my photos. I renamed the folder and all my photos to small letters with no spaces, and made the photos smaller so the pages load faster. I also fixed the contact form and made the phone number and email clickable. |
+| **Best Practices**: linting, error handling and file organisation | **Linting:** I checked every page with the W3C validator and my CSS with Stylelint, and fixed everything they found. All files now pass with 0 errors. **Error handling:** my form now has labels and `required` boxes, so it shows a message if you leave a box empty or type a wrong email. **File organisation:** my photos now have clear names like `hair-growth-oil.jpg`. I also cleaned up my CSS. Some rules were written twice and were fighting each other. My second `BODY` rule was even turning the whole page dark green. Now each rule is written once. I also added `lang` and `charset`, added labels to my form, fixed HTML attributes that had no space between them and used proper tags like `<header>`, `<main>` and `<footer>`. |
+| **Presentation** | All four pages now have the same menu, footer and style, so it looks like one real business. I stopped making every paragraph bold so the text is easier to read. |
+| **Readability and Documentation** | I added simple comments to my CSS and HTML and rewrote this README to explain all my changes. |
 
 ---
 
@@ -284,9 +272,7 @@ Some photos on the website are real photos of my garden, and one is a real photo
 
 ---
 
-## Author
 
-**Sijabulile Ncube**
 
 - GitHub: [Sijabulile-Ncube](https://github.com/Sijabulile-Ncube)
 - LinkedIn: [linkedin.com/in/sijabulilemn](https://linkedin.com/in/sijabulilemn)
