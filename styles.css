@@ -251,9 +251,11 @@ a {
     box-shadow: 0 6px 20px rgb(0 0 0 / 10%);
 }
 
-/* my daughter's photo is very tall, so I move it down to show her face */
-.face-photo {
-    object-position: center 75%;
+/* I show my daughter's whole photo so you can see all her hair, not just her face */
+.two-columns .face-photo {
+    width: auto;
+    max-height: 620px;
+    margin: 0 auto;
 }
 
 /* my herbs photo is very wide, so I make it a square */
