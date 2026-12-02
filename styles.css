@@ -1,205 +1,579 @@
+/* 4C Hair Garden Naturals - my styles */
+
+/* My colours:
+   dark green  #1f3d2b
+   green       #3f6b4a
+   light green #dfe8d8
+   cream       #faf7f0
+   purple      #7a5c9e
+*/
+
+/* Basics */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial;
-    background-color: #f4f4f4;
     margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    color: #2b2b2b;
+    background-color: #faf7f0;
 }
 
-/* Navigation BAR*/
-
-nav {
-    background-color: darkgreen;
-    padding: 15px;
-    text-align: center;
+/* this stops pictures from going bigger than their box */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-    font-size: 18px;
-}
-
-/* Header */
-
-header {
-    background-color: lightgreen;
-    text-align: center;
-    padding: 30px;
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+    color: #1f3d2b;
+    line-height: 1.2;
+    margin-top: 0;
 }
 
 h1 {
-    color: darkgreen;
-    font-size: 40px;
+    font-size: 54px;
+}
+
+h2 {
+    font-size: 38px;
+}
+
+h3 {
+    font-size: 21px;
+}
+
+a {
+    color: #3f6b4a;
+}
+
+/* I use this box to keep everything in the middle of the page */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Navigation BAR */
+
+.site-header {
+    background-color: #1f3d2b;
+    position: sticky; /* the menu stays at the top when you scroll */
+    top: 0;
+    z-index: 10;
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 0;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #c9b6e4;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+.nav-links a:hover {
+    background-color: #3f6b4a;
+}
+
+/* this shows which page you are on */
+.nav-links a.active {
+    background-color: white;
+    color: #1f3d2b;
+    font-weight: bold;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 30px;
+    border: 2px solid #1f3d2b;
+    background-color: #1f3d2b;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #3f6b4a;
+    border-color: #3f6b4a;
+}
+
+/* white button with no colour inside */
+.btn-outline {
+    background-color: transparent;
+    border-color: white;
+}
+
+.btn-outline:hover {
+    background-color: white;
+    color: #1f3d2b;
+    border-color: white;
+}
+
+/* Big banner on the home page */
+
+.hero {
+    /* my herbs photo with a dark green layer on top so the white words are easy to read */
+    background-image: linear-gradient(rgb(20 40 28 / 65%), rgb(20 40 28 / 65%)), url("images/herbs.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 110px 0;
+}
+
+.hero h1 {
+    color: white;
+    margin-bottom: 14px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 620px;
+    margin: 0 auto 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Banner at the top of the other pages */
+
+.page-banner {
+    background-color: #dfe8d8;
+    text-align: center;
+    padding: 60px 0 50px;
+}
+
+.page-banner p {
+    color: #5d6459;
+    font-size: 19px;
+    max-width: 600px;
+    margin: 0 auto;
 }
 
 /* Sections */
 
-section {
-    background-color: rgba(197, 238, 197, 0.5);
-    margin: 20px;
-    padding: 20px;
+.section {
+    padding: 70px 0;
 }
 
-/* Headings */
+/* light green sections */
+.section-green {
+    background-color: #dfe8d8;
+}
 
-h2 {
-    color: black;
+.section-title {
     text-align: center;
+    margin-bottom: 40px;
 }
 
-/* Images */
+.section-title p {
+    color: #5d6459;
+    max-width: 600px;
+    margin: 0 auto;
+}
 
-img {
-    width: 300px;
-    height: auto;
-    margin-top: 15px;
+/* the small purple words above the headings */
+.small-title {
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #7a5c9e;
+    margin-bottom: 8px;
+}
+
+/* the small words on the dark banner are light purple */
+.hero .small-title {
+    color: #c9b6e4;
+}
+
+/* picture on the left, words on the right */
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.two-columns img {
+    width: 100%;
+    max-height: 520px;
+    object-fit: cover; /* fills the space without stretching the photo */
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgb(0 0 0 / 10%);
+}
+
+/* my daughter's photo is very tall, so I move it down to show her face */
+.face-photo {
+    object-position: center 75%;
+}
+
+/* my herbs photo is very wide, so I make it a square */
+.square-photo {
+    aspect-ratio: 1 / 1;
+}
+
+/* Herb list */
+
+.herbs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.herbs li {
+    background-color: white;
+    border: 1px solid #c8d6c0;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-weight: bold;
+    color: #1f3d2b;
 }
 
 /* Products */
 
-.product {
-    margin-bottom: 30px;
+/* 4 products next to each other */
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 26px;
 }
 
-/* Form */
-
-input,
-textarea {
-    width: 250px;
-    padding: 10px;
+.product-card {
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgb(0 0 0 / 10%);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
-/* Button */
+/* the card moves up a little when you hover on it */
+.product-card:hover {
+    transform: translateY(-4px);
+}
 
-button {
-    background-color: darkgreen;
+/* all product photos are the same size */
+.product-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* on the products page the product names are h2, so I make them the same size as h3 */
+.card-text h2 {
+    font-size: 21px;
+}
+
+.card-text {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+/* flex-grow pushes the buttons down so they line up */
+.card-text p {
+    color: #5d6459;
+    margin: 0 0 18px;
+    flex-grow: 1;
+}
+
+.card-text .btn {
+    align-self: flex-start;
+    padding: 9px 20px;
+    font-size: 15px;
+}
+
+.center {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Why choose us boxes */
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+}
+
+.feature {
+    background-color: white;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 6px 20px rgb(0 0 0 / 10%);
+    text-align: center;
+}
+
+.feature .icon {
+    font-size: 32px;
+}
+
+.feature p {
+    color: #5d6459;
+    margin-bottom: 0;
+}
+
+/* Purple section */
+
+.purple-section {
+    background-color: #7a5c9e;
     color: white;
-    border: none;
-    padding: 10px 20px;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.purple-section h2 {
+    color: white;
+}
+
+.purple-section p {
+    max-width: 560px;
+    margin: 0 auto 26px;
+}
+
+/* Contact page */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contact-form,
+.contact-info {
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgb(0 0 0 / 10%);
+    padding: 32px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #1f3d2b;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #c8d6c0;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #faf7f0;
+}
+
+.form-group textarea {
+    height: 140px;
+}
+
+/* green border when you click inside a box */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 3px solid #dfe8d8;
+    border-color: #3f6b4a;
+}
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-info li {
+    padding: 12px 0;
+    border-bottom: 1px solid #dfe8d8;
+}
+
+.contact-info strong {
+    display: block;
+    color: #1f3d2b;
+}
+
+.note {
+    background-color: #dfe8d8;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 18px;
+    font-size: 15px;
 }
 
 /* Footer */
 
-footer {
-    background-color: darkgreen;
+.site-footer {
+    background-color: #1f3d2b;
+    color: #d6e2d2;
+    padding: 50px 0 24px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+}
+
+.site-footer h3 {
     color: white;
-    text-align: center;
-    padding: 15px;
+    font-size: 18px;
 }
 
-/* Responsive Design */
-
-@media (max-width: 600px) {
-
-    nav a {
-        display: block;
-        margin: 10px;
-    }
-
-    img {
-        width: 100%;
-    }
-
-    input,
-    textarea {
-        width: 100%;
-    }
-
-}
-h2 {
-    color: darkgreen;
-    text-align: center;
-}
-.about-text {
-    text-align: center;
-}
-.about-text {
-    text-align: center;}
-    
-.center-image {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    width: 250px;
-    height: auto;
-    max-height: 400px;
-}
-header img {
-    width: 100%;
-    height: auto;
-}
-BODY {
-    font-family: Arial;
-    background-color: darkgreen;
+.site-footer ul {
+    list-style: none;
+    padding: 0;
     margin: 0;
 }
-.product img,
-.product span {
-    vertical-align: middle;
-}
-.product span {
-    color: maroon;  
-    font-weight: bold;
-}
-.contact-container {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+
+/* normal and visited links in the footer */
+.site-footer a:link,
+.site-footer a:visited {
+    color: #d6e2d2;
+    text-decoration: none;
 }
 
-.contact-info {
-    text-align: right;
+.site-footer a:hover {
+    color: white;
+    text-decoration: underline;
 }
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #3f6b4a;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 15px;
+}
+
 /* Responsive Design */
 
-@media (max-width: 768px) {
+/* tablets */
+@media (width <= 1000px) {
+    /* 2 products next to each other */
+    .product-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
 
-    nav a {
-        display: block;
-        margin: 10px 0;
+@media (width <= 800px) {
+    /* everything goes under each other */
+    .two-columns,
+    .contact-grid,
+    .footer-grid,
+    .features {
+        grid-template-columns: 1fr;
     }
 
-    header {
-        padding: 15px;
+    .two-columns {
+        gap: 30px;
+    }
+
+    .two-columns img {
+        max-height: 420px;
     }
 
     h1 {
-        font-size: 28px;
+        font-size: 40px;
     }
 
-    .product {
-        flex-direction: column;
-        text-align: center;
+    h2 {
+        font-size: 30px;
     }
 
-    .product img {
-        width: 100%;
-        max-width: 300px;
+    .hero {
+        padding: 80px 0;
     }
 
-    .product span {
-        display: block;
-        margin-top: 10px;
+    .section {
+        padding: 50px 0;
+    }
+}
+
+/* phones */
+@media (width <= 560px) {
+    /* 1 product per row */
+    .product-grid {
+        grid-template-columns: 1fr;
     }
 
-    .contact-container {
-        flex-direction: column;
+    /* logo on top and the menu under it */
+    .site-header .container {
+        justify-content: center;
     }
 
+    .nav-links {
+        justify-content: center;
+    }
+
+    .nav-links a {
+        padding: 6px 12px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .contact-form,
     .contact-info {
-        text-align: center;
-        margin-top: 20px;
+        padding: 22px;
     }
-
-    input,
-    textarea {
-        width: 100%;
-        max-width: 100%;
-    }
-
-    .center-image {
-        width: 100%;
-        max-width: 300px;
-    }
-
 }
